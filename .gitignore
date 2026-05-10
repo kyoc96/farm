@@ -1,0 +1,45 @@
+# Local-only farm data
+local-data/
+private-data/
+data/
+exports/
+backups/
+archive/
+
+# Databases and generated files
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.parquet
+*.feather
+*.gpkg
+*.shp
+*.shx
+*.prj
+*.cpg
+*.qgz
+*.geojson
+*.zip
+*.7z
+*.bak
+*.tmp
+.DS_Store
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+
+# Python / notebooks / caches
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Logs
+*.log
